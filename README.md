@@ -1,5 +1,7 @@
-# Mouse Fault  
-### Button Health Checker
+<img width="1920" height="1344" alt="Mouse-Button-Fault-Tester-04-25-2026_03_48_PM" src="https://github.com/user-attachments/assets/40d57142-e6d5-46b7-a01d-f699cd54b423" />
+
+
+### Mouse Fault Detector 
 
 ---
 
